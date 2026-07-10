@@ -1097,3 +1097,41 @@ p {
 .solid-theme-bg {
   background-color: #ffffff !important;
 }
+
+/* Mobile view adjustments for CTA section in Home 2 */
+@media (max-width: 768px) {
+  .cta-luxury-section .section-title {
+    font-size: 1.6rem !important;
+  }
+  .cta-luxury-section .body-lead {
+    font-size: 0.95rem !important;
+  }
+  .cta-luxury-section .btn-premium {
+    font-size: 0.85rem !important;
+    padding: 0.65rem 1.2rem !important;
+    white-space: nowrap !important;
+  }
+  .btn-solution-form {
+    font-size: 0.85rem !important;
+    padding: 0.65rem 1.2rem !important;
+    white-space: nowrap !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .cta-luxury-section .section-title {
+    font-size: 1.4rem !important;
+  }
+  .cta-luxury-section .body-lead {
+    font-size: 0.85rem !important;
+  }
+  .cta-luxury-section .btn-premium {
+    font-size: 0.78rem !important;
+    padding: 0.55rem 0.9rem !important;
+  }
+  .btn-solution-form {
+    font-size: 0.78rem !important;
+    padding: 0.55rem 0.9rem !important;
+  }
+}
+

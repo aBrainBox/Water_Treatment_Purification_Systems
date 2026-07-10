@@ -159,6 +159,10 @@
   color: var(--accent-color) !important;
 }
 
+[data-theme="dark"] .footer-logo {
+  color: #ffffff;
+}
+
 /* System Engineering Schematic Details Panel */
 [data-theme="dark"] .schematic-details-box .bg-light {
   background-color: var(--bg-secondary) !important;
