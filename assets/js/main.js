@@ -24,8 +24,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // 5. Statistics Counters (Intersection Observer)
   initStatsCounters();
 
-  // 6. Interactive 3D Water Technology Experience (Three.js)
-  initWebGL3DExperience();
+  // 6. Interactive 3D Water Technology Experience (Three.js) (Disabled)
+  // initWebGL3DExperience();
 
   // 7. Form Validations
   initFormValidation();
@@ -274,7 +274,7 @@ function initWebGL3DExperience() {
   
   // Set background color transparent so CSS themes flow under it
   const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-  scene.fog = new THREE.FogExp2(isDark ? 0x030712 : 0xffffff, 0.015);
+  scene.fog = new THREE.FogExp2(isDark ? 0x030712 : 0xf0f9ff, 0.015);
 
   // Camera settings
   camera = new THREE.PerspectiveCamera(60, container.clientWidth / container.clientHeight, 0.1, 1000);
@@ -414,7 +414,7 @@ function initWebGL3DExperience() {
   // Track Theme Changes to update WebGL styles dynamically
   window.addEventListener('themeChanged', (e) => {
     const currentIsDark = e.detail.theme === 'dark';
-    scene.fog.color.setHex(currentIsDark ? 0x030712 : 0xffffff);
+    scene.fog.color.setHex(currentIsDark ? 0x030712 : 0xf0f9ff);
     pMaterial.color.setHex(currentIsDark ? 0x38bdf8 : 0x0284c7);
   });
 

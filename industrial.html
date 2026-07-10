@@ -32,8 +32,6 @@
   </div>
 
   <!-- WebGL Background Canvas -->
-  <div id="webgl-canvas-container" class="canvas-bg" aria-hidden="true"></div>
-
   <!-- Header Section -->
   <header class="fixed-top">
     <nav class="navbar premium-navbar navbar-expand-xl py-0" aria-label="Main Navigation">
@@ -240,7 +238,7 @@
               <h2 class="h2 mb-4 text-white">Separation & Purification Process</h2>
               <p class="text-light mb-4">Our industrial treatment loops rely on pressurized cross-flow separation. By driving water against dense membranes, solutes stay behind while purified permeate moves forward.</p>
               
-              <ol class="d-flex flex-column gap-3 ps-3 text-light">
+              <ol class="d-flex flex-column gap-3 ps-3 text-light mb-0">
                 <li><strong>Raw Pre-treatment:</strong> Multimedia quartz and activated carbon filters reduce suspended solids and scale potentials.</li>
                 <li><strong>Chemical Dosing:</strong> Anti-scalant dosing prevents calcium scale formation on membranes.</li>
                 <li><strong>High-Pressure separation:</strong> Advanced multistage pumps push the feed water past the semi-permeable boundary.</li>
@@ -249,28 +247,44 @@
             </div>
           </div>
           <div class="col-lg-6">
-            <div style="background: rgba(0,0,0,0.35); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-radius: 20px; padding: 40px; border: 1px solid rgba(255, 255, 255, 0.1);">
-              <h3 class="h5 mb-4 fw-bold text-white">Engineering Quality Safeguards</h3>
-              <ul class="list-unstyled mb-0 d-flex flex-column gap-3 text-light">
-                <li class="d-flex align-items-start gap-2">
-                  <i data-lucide="check" class="text-success mt-1 flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-                  <div>
-                    <strong>Fouling Prevention:</strong> Integrated Clean-in-Place (CIP) systems run automatically to flush scales.
-                  </div>
-                </li>
-                <li class="d-flex align-items-start gap-2">
-                  <i data-lucide="check" class="text-success mt-1 flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-                  <div>
-                    <strong>Energy Recovery:</strong> Isobaric chambers capture feed-brine energy, cutting system power use by 30%.
-                  </div>
-                </li>
-                <li class="d-flex align-items-start gap-2">
-                  <i data-lucide="check" class="text-success mt-1 flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-                  <div>
-                    <strong>Corrosion Control:</strong> Wet parts and piping are constructed of Stainless Steel 316L or Duplex Steel.
-                  </div>
-                </li>
-              </ul>
+            <div class="p-2 border border-info-subtle bg-light-gradient rounded-4 overflow-hidden shadow">
+              <img src="assets/images/industrial-detail.png" alt="Industrial reverse osmosis water treatment system skid" class="img-fluid rounded-3 w-100">
+            </div>
+            <p class="text-center text-secondary fs-8 mt-2">Figure 1: Fully integrated AQUATECH Industrial Reverse Osmosis (RO) skid with automated valves and high-pressure piping.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Quality Safeguards -->
+    <section class="py-5 bg-light-gradient">
+      <div class="container py-4 text-start">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-8">
+            <span class="text-uppercase tracking-widest text-muted fs-7">System Protection</span>
+            <h2 class="section-title mt-2">Engineering Quality Safeguards</h2>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-success mb-3"><i data-lucide="check-circle" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold text-primary">Fouling Prevention</h3>
+              <p class="text-secondary mb-0">Integrated Clean-in-Place (CIP) systems run automatically to flush scales and restore system permeability.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-success mb-3"><i data-lucide="check-circle" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold text-primary">Energy Recovery</h3>
+              <p class="text-secondary mb-0">Isobaric chambers capture feed-brine energy, cutting system power use by 30% dynamically.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-success mb-3"><i data-lucide="check-circle" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold text-primary">Corrosion Control</h3>
+              <p class="text-secondary mb-0">Wet parts and piping are constructed of Stainless Steel 316L or Duplex Steel for ultimate longevity.</p>
             </div>
           </div>
         </div>
@@ -420,7 +434,6 @@
 
   <!-- JS CDNs -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="assets/js/main.js"></script>
 </body>

@@ -32,8 +32,6 @@
   </div>
 
   <!-- WebGL Background Canvas -->
-  <div id="webgl-canvas-container" class="canvas-bg" aria-hidden="true"></div>
-
   <!-- Header Section -->
   <header class="fixed-top">
     <nav class="navbar premium-navbar navbar-expand-xl py-0" aria-label="Main Navigation">
@@ -231,7 +229,7 @@
               <h2 class="h2 mb-4 text-white">Multi-Stage Separation Path</h2>
               <p class="text-light mb-4">Our premium filters utilize a sequential mechanical and chemical separation path to remove contaminants while preserving essential trace minerals.</p>
               
-              <ol class="d-flex flex-column gap-3 ps-3 text-light">
+              <ol class="d-flex flex-column gap-3 ps-3 text-light mb-0">
                 <li><strong>Sediment Interception:</strong> High-density poly-spun fibers filter out rust, sand, dirt, and suspended particles.</li>
                 <li><strong>Carbon Block Adsorption:</strong> Activated coconut shell carbon adsorbs chlorine, trihalomethanes (THMs), and VOCs.</li>
                 <li><strong>Molecular RO Filtration:</strong> Pre-washed polyamide membranes remove heavy metals (Lead, Arsenic, Chromium) and micro-solutes.</li>
@@ -241,28 +239,52 @@
             </div>
           </div>
           <div class="col-lg-6">
-            <div class="p-4 border bg-white shadow-sm">
-              <h3 class="h5 mb-4 fw-bold">Smart IoT Integration App</h3>
-              <p class="text-secondary mb-3">Keep track of your household water safety parameters directly from our AQUA-LINK mobile application:</p>
-              
-              <ul class="list-unstyled mb-0 d-flex flex-column gap-3 text-secondary">
-                <li class="d-flex align-items-start gap-2">
-  <i data-lucide="check-circle" class="mt-1 text-info flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-  <div><span><strong>Filter Lifespan Indicator:</strong> Percent trackers alert you when replacement is needed.</span></div>
-</li>
-                <li class="d-flex align-items-start gap-2">
-  <i data-lucide="check-circle" class="mt-1 text-info flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-  <div><span><strong>Purified TDS Log:</strong> Read inlet and outlet TDS values updated daily.</span></div>
-</li>
-                <li class="d-flex align-items-start gap-2">
-  <i data-lucide="check-circle" class="mt-1 text-info flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-  <div><span><strong>Leak Alarm Shut-off:</strong> Instantly shut down intake valves if a leak is detected inside the cabinet.</span></div>
-</li>
-                <li class="d-flex align-items-start gap-2">
-  <i data-lucide="check-circle" class="mt-1 text-info flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-  <div><span><strong>Automated Reorder:</strong> Automatically place order drafts for replacement filter cartridges.</span></div>
-</li>
-              </ul>
+            <div class="p-2 border border-info-subtle bg-light-gradient rounded-4 overflow-hidden shadow">
+              <img src="assets/images/residential-detail.png" alt="Sleek home under-sink reverse osmosis system" class="img-fluid rounded-3 w-100">
+            </div>
+            <p class="text-center text-secondary fs-8 mt-2">Figure 3: Compact and sleek under-sink active reverse osmosis system designed for residential drinking water purification.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smart IoT Integration Section -->
+    <section class="py-5 bg-light-gradient">
+      <div class="container py-4 text-start">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-8">
+            <span class="text-uppercase tracking-widest text-muted fs-7">Smart Monitoring</span>
+            <h2 class="section-title mt-2">Smart IoT Integration App</h2>
+            <p class="text-secondary mt-3">Keep track of your household water safety parameters directly from our AQUA-LINK mobile application.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-3">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-info mb-3"><i data-lucide="life-buoy" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold">Filter Lifespan</h3>
+              <p class="text-secondary mb-0 fs-7">Percent trackers alert you when filter replacement is needed.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-info mb-3"><i data-lucide="line-chart" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold">Purified TDS Log</h3>
+              <p class="text-secondary mb-0 fs-7">Read inlet and outlet TDS values updated daily.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-info mb-3"><i data-lucide="bell-ring" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold">Leak Alarm</h3>
+              <p class="text-secondary mb-0 fs-7">Instantly shut down intake valves if a leak is detected inside the cabinet.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-info mb-3"><i data-lucide="shopping-cart" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold">Automated Reorder</h3>
+              <p class="text-secondary mb-0 fs-7">Automatically place order drafts for replacement filter cartridges.</p>
             </div>
           </div>
         </div>
@@ -412,7 +434,6 @@
 
   <!-- JS CDNs -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="assets/js/main.js"></script>
 </body>

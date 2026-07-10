@@ -32,8 +32,6 @@
   </div>
 
   <!-- WebGL Background Canvas -->
-  <div id="webgl-canvas-container" class="canvas-bg" aria-hidden="true"></div>
-
   <!-- Header Section -->
   <header class="fixed-top">
     <nav class="navbar premium-navbar navbar-expand-xl py-0" aria-label="Main Navigation">
@@ -224,6 +222,8 @@
 
     <!-- Flow Pathway Section -->
     <section class="py-5">
+    <!-- Intake to Distribution Flow Section -->
+    <section class="py-5">
       <div class="container py-4 text-start">
         <div class="row align-items-center g-5">
           <div class="col-lg-6">
@@ -233,25 +233,25 @@
               
               <ul class="list-unstyled mb-0 d-flex flex-column gap-3 text-light">
                 <li class="d-flex align-items-start gap-2">
-                  <div class="fw-bold text-black me-2">01</div>
+                  <div class="fw-bold me-2 text-info">01</div>
                   <div>
                     <strong>Coagulation & Flocculation:</strong> Flash mixers inject alum polymers to force tiny particles to cluster into larger masses (floc).
                   </div>
                 </li>
                 <li class="d-flex align-items-start gap-2">
-                  <div class="fw-bold text-black me-2">02</div>
+                  <div class="fw-bold me-2 text-info">02</div>
                   <div>
                     <strong>Sedimentation Clarification:</strong> Floc settled at gravity basements leaves clean, pre-clarified water at the surface weir.
                   </div>
                 </li>
                 <li class="d-flex align-items-start gap-2">
-                  <div class="fw-bold text-black me-2">03</div>
+                  <div class="fw-bold me-2 text-info">03</div>
                   <div>
                     <strong>Ultrafiltration Barriers:</strong> Polymeric capillary membranes filter out viruses, bacteria, and residual particles up to 0.02 microns.
                   </div>
                 </li>
                 <li class="d-flex align-items-start gap-2">
-                  <div class="fw-bold text-black me-2">04</div>
+                  <div class="fw-bold me-2 text-info">04</div>
                   <div>
                     <strong>Residual Disinfection:</strong> Controlled chlorine dosing secures microbiological protection throughout the pipeline network.
                   </div>
@@ -260,28 +260,52 @@
             </div>
           </div>
           <div class="col-lg-6">
-            <div class="p-4 border bg-white shadow-sm">
-              <h3 class="h5 mb-4 fw-bold">SCADA Monitoring Telemetry</h3>
-              <p class="text-secondary mb-3">Our municipal installations include a complete digital monitoring array linked to regional Control Operations:</p>
-              
-              <ul class="list-unstyled mb-0 d-flex flex-column gap-2 text-secondary">
-                <li class="d-flex align-items-start gap-2">
-  <i data-lucide="activity" class="mt-1 text-info flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-  <div>Real-time pH, turbidity, and chlorine recorders</div>
-</li>
-                <li class="d-flex align-items-start gap-2">
-  <i data-lucide="alert-triangle" class="mt-1 text-info flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-  <div>Automated shutdown loops on feed quality breach</div>
-</li>
-                <li class="d-flex align-items-start gap-2">
-  <i data-lucide="sliders" class="mt-1 text-info flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-  <div>Remote flow adjustment valve regulators</div>
-</li>
-                <li class="d-flex align-items-start gap-2">
-  <i data-lucide="lock" class="mt-1 text-info flex-shrink-0" width="32" height="32" style="min-width: 32px; min-height: 32px;"></i>
-  <div>Cyber-secure localized server vaults (NIST standard)</div>
-</li>
-              </ul>
+            <div class="p-2 border border-info-subtle bg-light-gradient rounded-4 overflow-hidden shadow">
+              <img src="assets/images/municipal-detail.png" alt="Large scale municipal drinking water clarifier filtration plant" class="img-fluid rounded-3 w-100">
+            </div>
+            <p class="text-center text-secondary fs-8 mt-2">Figure 2: Multi-barrier municipal filtration station featuring sedimentation clarifiers and polymeric capillary membranes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCADA Monitoring Telemetry Section -->
+    <section class="py-5 bg-light-gradient">
+      <div class="container py-4 text-start">
+        <div class="row justify-content-center text-center mb-5">
+          <div class="col-lg-8">
+            <span class="text-uppercase tracking-widest text-muted fs-7">Digital Infrastructure</span>
+            <h2 class="section-title mt-2">SCADA Monitoring Telemetry</h2>
+            <p class="text-secondary mt-3">Our municipal installations include a complete digital monitoring array linked to regional Control Operations for 24/7 reliability.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-3">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-info mb-3"><i data-lucide="activity" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold">Real-Time Metrics</h3>
+              <p class="text-secondary mb-0 fs-7">Continuous recording of pH, turbidity, and chlorine levels at each distribution node.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-info mb-3"><i data-lucide="alert-triangle" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold">Automated Shutdown</h3>
+              <p class="text-secondary mb-0 fs-7">Failsafe shutdown loops automatically isolate lines on feed water quality breaches.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-info mb-3"><i data-lucide="sliders" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold">Remote Valve Regulators</h3>
+              <p class="text-secondary mb-0 fs-7">Central operations can adjust remote valves to manage peak demand grid variations.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="border bg-white p-4 h-100 shadow-sm rounded-4">
+              <div class="text-info mb-3"><i data-lucide="lock" class="w-8 h-8"></i></div>
+              <h3 class="h6 mb-2 fw-bold">Cyber-Secure Servers</h3>
+              <p class="text-secondary mb-0 fs-7">Localized server vaults fully compliant with NIST standards protect the water grid.</p>
             </div>
           </div>
         </div>
@@ -431,7 +455,6 @@
 
   <!-- JS CDNs -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="assets/js/main.js"></script>
 </body>

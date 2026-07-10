@@ -32,8 +32,6 @@
   </div>
 
   <!-- WebGL Background Canvas -->
-  <div id="webgl-canvas-container" class="canvas-bg" aria-hidden="true"></div>
-
   <!-- Header Section -->
   <header class="fixed-top">
     <nav class="navbar premium-navbar navbar-expand-xl py-0" aria-label="Main Navigation">
@@ -205,31 +203,36 @@
             <h2 class="h2 mb-4">Working Process</h2>
             <p class="text-secondary mb-4">Reverse Osmosis forces raw feed water through semi-permeable membranes under hydraulic pressure. This isolates pure water molecules from dissolved solutes, chemical deposits, and organic particulates.</p>
             
-            <ol class="d-flex flex-column gap-3 ps-3 text-secondary">
+            <ol class="d-flex flex-column gap-3 ps-3 text-secondary mb-4">
               <li><strong>Pre-treatment:</strong> Sand media and carbon filters remove suspended solids and neutralize chlorine vectors to protect RO membranes.</li>
               <li><strong>Pressurization:</strong> Multistage centrifugal pumps elevate pressure above natural osmotic thresholds.</li>
               <li><strong>Membrane Separation:</strong> Solute molecules are rejected at the membrane face, forming a concentrated waste stream (brine) and a pure permeate stream.</li>
               <li><strong>Post-treatment:</strong> Permeate is subjected to pH correction, UV sterilization, and optional mineral replenishment.</li>
             </ol>
-          </div>
-          <div class="col-lg-6">
-            <div class="p-4 border bg-secondary">
-              <h3 class="h5 mb-3 fw-bold">Design Benefits</h3>
-              <ul class="list-unstyled mb-0 d-flex flex-column gap-2 text-secondary">
+            
+            <div class="p-4 border bg-white shadow-sm rounded-4 mt-4">
+              <h3 class="h6 mb-3 fw-bold text-primary">Design Benefits</h3>
+              <ul class="list-unstyled mb-0 d-flex flex-column gap-2 text-secondary fs-7">
                 <li class="d-flex align-items-start gap-2">
-  <i style="min-width: 24px;" data-lucide="check" class="mt-1 text-success"></i>
-  <div>Highly resistant composite membrane layers</div>
-</li>
+                  <i data-lucide="check" class="mt-1 text-success" width="16" height="16"></i>
+                  <div>Highly resistant composite membrane layers</div>
+                </li>
                 <li class="d-flex align-items-start gap-2">
-  <i style="min-width: 24px;" data-lucide="check" class="mt-1 text-success"></i>
-  <div>Energy recovery devices to recycle hydraulic pressure</div>
-</li>
+                  <i data-lucide="check" class="mt-1 text-success" width="16" height="16"></i>
+                  <div>Energy recovery devices to recycle hydraulic pressure</div>
+                </li>
                 <li class="d-flex align-items-start gap-2">
-  <i style="min-width: 24px;" data-lucide="check" class="mt-1 text-success"></i>
-  <div>Integrated clean-in-place (CIP) membrane scrub systems</div>
-</li>
+                  <i data-lucide="check" class="mt-1 text-success" width="16" height="16"></i>
+                  <div>Integrated clean-in-place (CIP) membrane scrub systems</div>
+                </li>
               </ul>
             </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="p-2 border border-info-subtle bg-light-gradient rounded-4 overflow-hidden shadow">
+              <img src="assets/images/service-detail.png" alt="Water treatment technician inspecting the system digital control panel" class="img-fluid rounded-3 w-100">
+            </div>
+            <p class="text-center text-secondary fs-8 mt-2">Figure 5: Professional technician calibrating real-time flow and TDS parameters at an active RO control terminal.</p>
           </div>
         </div>
       </div>
@@ -365,7 +368,6 @@
 
   <!-- JS CDNs -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="assets/js/main.js"></script>
 </body>
